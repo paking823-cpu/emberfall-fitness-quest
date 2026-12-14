@@ -57,3 +57,11 @@ The logic has 27 tests (nutrition numbers, plans for every combination of settin
 ## Credits
 
 All art (crests, icons, badges), sounds and names are original. Fonts: Jacquarda Bastarda 9, Pixelify Sans and Silkscreen (digits only) from Google Fonts (SIL Open Font License). The Sage gives general fitness guidance, not medical advice.
+
+## How this was built
+
+A personal project I designed and shipped: the game design, the nutrition and plan
+logic, the rank system and the UI are mine, and I wrote the 27 tests. I used Claude
+(an AI assistant) as a coding pair while building it — drafting code, refactoring and
+writing docs — and I reviewed and tested everything it produced. The optional Sage
+coach calls the Anthropic API only with a key you supply.
